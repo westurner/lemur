@@ -197,30 +197,29 @@ end
 
 -- Abstraction over filesystem APIs
 local function readFile(path)
-	local handle, err = io.open(path, "r")
-
-	if not handle then
-		return nil, err
-	end
-
-	local contents = handle:read("*all")
-	handle:close()
-
-	return contents
-end
-
-if love then
-	local oldReadFile = readFile
-
-	readFile = function(path)
-		local contents = love.filesystem.read(path)
-
-		-- It could still exist outside the sandbox!
-		if not contents then
-			return oldReadFile(path)
+	if io and io.open then
+		local handle, err = io.open(path, "r")
+		if not handle then
+			return nil, err
 		end
-
+		local contents = handle:read("*all")
+		handle:close()
 		return contents
+	end
+	if love and love.filesystem and love.filesystem.read then
+		local contents = love.filesystem.read(path)
+		if contents then
+			return contents
+		end
+	end
+	local fs = require("@lune/fs")
+	local ok, contents = pcall(function()
+		return fs.readFile(path)
+	end)
+	if ok then
+		return contents
+	else
+		return nil, "fs.readFile failed"
 	end
 end
 
@@ -238,9 +237,9 @@ local moduleResults = {}
 local function makeImport(rootPath)
 	return function(modulePath)
 		local currentPath = rootPath
-
+		-- Always require explicit path propagation; if not provided, error out
 		if currentPath == nil then
-			currentPath = Path.fromString(debug.getinfo(2, "S").source:gsub("^@", ""))
+			error("makeImport: currentPath must be provided for relative imports. Patch your loader to always pass the file path.", 2)
 		end
 
 		if type(modulePath) ~= "string" then
@@ -274,7 +273,7 @@ local function makeImport(rootPath)
 				-- Hand-craft an environment for the module we're loading
 				-- The module won't be able to iterate over globals!
 				local env = setmetatable({
-					import = makeImport(path),
+					import = makeImport(path), -- Pass the current module's path for correct relative imports
 				}, {
 					__index = _G,
 					__newindex = _G,

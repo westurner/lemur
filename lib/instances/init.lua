@@ -56,7 +56,7 @@ local names = {
 local instances = {}
 
 for _, name in ipairs(names) do
-	instances[name] = import("./" .. name)
+	instances[name] = require("./" .. name)
 end
 
 return instances

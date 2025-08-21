@@ -1,4 +1,4 @@
-local instances = import("./instances")
+local instances = require("./instances")
 
 local Instance = {}
 

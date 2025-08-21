@@ -4,13 +4,13 @@
 	It is the root instance of the emulated hierarchy.
 ]]
 
-local Instance = import("./Instance")
-local TaskScheduler = import("./TaskScheduler")
-local createEnvironment = import("./createEnvironment")
-local fs = import("./fs")
-local Game = import("./instances/Game")
-local validateType = import("./validateType")
-local assign = import("./assign")
+local Instance = require("./Instance")
+local TaskScheduler = require("./TaskScheduler")
+local createEnvironment = require("./createEnvironment")
+local fs = require("./fs")
+local Game = require("./instances/Game")
+local validateType = require("./validateType")
+local assign = require("./assign")
 
 local defaultLoadFromFsOptions = {
 	loadInitModules = true,

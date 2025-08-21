@@ -1,4 +1,4 @@
-local BaseInstance = import("./BaseInstance")
+local BaseInstance = require("./BaseInstance")
 local AnalyticsService = BaseInstance:extend("AnalyticsService")
 
 return AnalyticsService
