@@ -2,8 +2,8 @@
 	Serves as just a source container right now.
 ]]
 
-local BaseInstance = import("./BaseInstance")
-local InstanceProperty = import("../InstanceProperty")
+local BaseInstance = require("./BaseInstance")
+local InstanceProperty = require("../InstanceProperty")
 
 local LocalScript = BaseInstance:extend("LocalScript", {
 	creatable = true,

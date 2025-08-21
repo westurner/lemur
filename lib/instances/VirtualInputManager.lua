@@ -1,3 +1,3 @@
-local BaseInstance = import("./BaseInstance")
+local BaseInstance = require("./BaseInstance")
 
 return BaseInstance:extend("VirtualInputManager")

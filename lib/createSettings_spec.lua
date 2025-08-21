@@ -1,5 +1,5 @@
-local createSettings = import("./createSettings")
-local typeof = import("./functions/typeof")
+local createSettings = require("./createSettings")
+local typeof = require("./functions/typeof")
 
 describe("functions.settings", function()
 	it("should be a function", function()

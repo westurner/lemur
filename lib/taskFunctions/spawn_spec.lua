@@ -1,5 +1,5 @@
-local createSpawn = import("./spawn")
-local TaskScheduler = import("../TaskScheduler")
+local createSpawn = require("./spawn")
+local TaskScheduler = require("../TaskScheduler")
 
 describe("taskFunctions.spawn", function()
 	it("should schedule after a small amount of time", function()

@@ -1,6 +1,6 @@
-local BaseInstance = import("./BaseInstance")
+local BaseInstance = require("./BaseInstance")
 local CoreGui = BaseInstance:extend("CoreGui")
-local ScreenGui = import("./ScreenGui")
+local ScreenGui = require("./ScreenGui")
 
 function CoreGui:init(instance)
 	local RobloxGui = ScreenGui:new()

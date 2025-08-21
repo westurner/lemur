@@ -1,10 +1,10 @@
-local createSettings = import("./createSettings")
-local functions = import("./functions")
-local libs = import("./libs")
-local taskFunctions = import("./taskFunctions")
-local types = import("./types")
-local Enum = import("./Enum")
-local Instance = import("./Instance")
+local createSettings = require("./createSettings")
+local functions = require("./functions")
+local libs = require("./libs")
+local taskFunctions = require("./taskFunctions")
+local types = require("./types")
+local Enum = require("./Enum")
+local Instance = require("./Instance")
 
 local baseEnvironment = {}
 

@@ -1,5 +1,5 @@
-local GuiService = import("./GuiService")
-local typeof = import("../functions/typeof")
+local GuiService = require("./GuiService")
+local typeof = require("../functions/typeof")
 
 describe("instances.GuiService", function()
 	it("should instantiate", function()

@@ -1,4 +1,4 @@
-local createEnumGroup = import("../createEnumGroup")
+local createEnumGroup = require("../createEnumGroup")
 
 local names = {
 	"ConnectionState",
@@ -35,7 +35,7 @@ local names = {
 local enums = {}
 
 for _, name in ipairs(names) do
-	enums[name] = import("./" .. name)
+	enums[name] = require("./" .. name)
 end
 
 return createEnumGroup(enums)

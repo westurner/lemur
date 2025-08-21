@@ -1,6 +1,6 @@
-local BaseInstance = import("./BaseInstance")
-local Vector2 = import("../types/Vector2")
-local InstanceProperty = import("../InstanceProperty")
+local BaseInstance = require("./BaseInstance")
+local Vector2 = require("../types/Vector2")
+local InstanceProperty = require("../InstanceProperty")
 
 local Camera = BaseInstance:extend("Camera", {
 	creatable = true,

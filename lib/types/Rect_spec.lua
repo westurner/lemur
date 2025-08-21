@@ -1,6 +1,6 @@
-local Rect = import("./Rect")
-local Vector2 = import("./Vector2")
-local typeof = import("../functions/typeof")
+local Rect = require("./Rect")
+local Vector2 = require("./Vector2")
+local typeof = require("../functions/typeof")
 
 local function extractRect(r)
 	return { r.Min.X, r.Min.Y, r.Max.X, r.Max.Y, r.Width, r.Height }

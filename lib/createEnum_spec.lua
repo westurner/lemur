@@ -1,5 +1,5 @@
-local createEnum = import("./createEnum")
-local typeof = import("./functions/typeof")
+local createEnum = require("./createEnum")
+local typeof = require("./functions/typeof")
 
 describe("createEnum", function()
 	it("should stringify as the input name", function()

@@ -1,9 +1,9 @@
-local Color3 = import("../types/Color3")
-local Font = import("../Enum/Font")
-local GuiButton = import("./GuiButton")
-local InstanceProperty = import("../InstanceProperty")
-local TextXAlignment = import("../Enum/TextXAlignment")
-local TextYAlignment = import("../Enum/TextYAlignment")
+local Color3 = require("../types/Color3")
+local Font = require("../Enum/Font")
+local GuiButton = require("./GuiButton")
+local InstanceProperty = require("../InstanceProperty")
+local TextXAlignment = require("../Enum/TextXAlignment")
+local TextYAlignment = require("../Enum/TextYAlignment")
 
 local TextButton = GuiButton:extend("TextButton", {
 	creatable = true,

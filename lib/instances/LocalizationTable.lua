@@ -1,6 +1,6 @@
-local BaseInstance = import("./BaseInstance")
-local InstanceProperty = import("../InstanceProperty")
-local json = import("../json")
+local BaseInstance = require("./BaseInstance")
+local InstanceProperty = require("../InstanceProperty")
+local json = require("../json")
 
 local LocalizationTable = BaseInstance:extend("LocalizationTable", {
 	creatable = true,

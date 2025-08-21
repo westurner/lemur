@@ -1,10 +1,10 @@
-local BaseInstance = import("./BaseInstance")
-local FillDirection = import("../Enum/FillDirection")
-local HorizontalAlignment = import("../Enum/HorizontalAlignment")
-local InstanceProperty = import("../InstanceProperty")
-local SortOrder = import("../Enum/SortOrder")
-local VerticalAlignment = import("../Enum/VerticalAlignment")
-local Vector2 = import("../types/Vector2")
+local BaseInstance = require("./BaseInstance")
+local FillDirection = require("../Enum/FillDirection")
+local HorizontalAlignment = require("../Enum/HorizontalAlignment")
+local InstanceProperty = require("../InstanceProperty")
+local SortOrder = require("../Enum/SortOrder")
+local VerticalAlignment = require("../Enum/VerticalAlignment")
+local Vector2 = require("../types/Vector2")
 
 local UIGridStyleLayout = BaseInstance:extend("UIGridStyleLayout")
 

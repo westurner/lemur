@@ -1,8 +1,8 @@
-local BaseInstance = import("./BaseInstance")
-local InstanceProperty = import("../InstanceProperty")
-local Signal = import("../Signal")
-local MouseBehavior = import("../Enum/MouseBehavior")
-local Platform = import("../Enum/Platform")
+local BaseInstance = require("./BaseInstance")
+local InstanceProperty = require("../InstanceProperty")
+local Signal = require("../Signal")
+local MouseBehavior = require("../Enum/MouseBehavior")
+local Platform = require("../Enum/Platform")
 
 local UserInputService = BaseInstance:extend("UserInputService")
 

@@ -1,4 +1,4 @@
-local debug = import("./debug")
+local debug = require("./debug")
 
 describe("libs.debug", function()
 	describe("restricted functions", function()

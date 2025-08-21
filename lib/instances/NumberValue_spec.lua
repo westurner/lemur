@@ -1,4 +1,4 @@
-local Instance = import("../Instance")
+local Instance = require("../Instance")
 
 describe("instances.NumberValue", function()
 	it("should instantiate", function()

@@ -1,4 +1,4 @@
-local HttpService = import("./HttpService")
+local HttpService = require("./HttpService")
 
 describe("instances.HttpService", function()
 	it("should instantiate", function()

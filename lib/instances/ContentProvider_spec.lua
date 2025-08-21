@@ -1,4 +1,4 @@
-local ContentProvider = import("./ContentProvider")
+local ContentProvider = require("./ContentProvider")
 
 describe("instances.ContentProvider", function()
 	it("should instantiate", function()

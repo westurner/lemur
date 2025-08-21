@@ -1,7 +1,7 @@
-local assign = import("../assign")
-local typeKey = import("../typeKey")
-local typeof = import("../functions/typeof")
-local UDim = import("./UDim")
+local assign = require("../assign")
+local typeKey = require("../typeKey")
+local typeof = require("../functions/typeof")
+local UDim = require("./UDim")
 
 local function lerpNumber(a, b, alpha)
 	return (1 - alpha) * a + b * alpha

@@ -3,8 +3,8 @@
 	Since settings implements the GetFFlag method, we need to pass fast flags
 	from a Habitat instance.
 ]]
-local assign = import("./assign")
-local RenderSettings = import("./functions/settings/RenderSettings")
+local assign = require("./assign")
+local RenderSettings = require("./functions/settings/RenderSettings")
 
 local Settings = {}
 

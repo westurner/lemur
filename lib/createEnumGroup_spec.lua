@@ -1,7 +1,7 @@
-local typeof = import("./functions/typeof")
-local createEnum = import("./createEnum")
+local typeof = require("./functions/typeof")
+local createEnum = require("./createEnum")
 
-local createEnumGroup = import("./createEnumGroup")
+local createEnumGroup = require("./createEnumGroup")
 
 describe("createEnumGroup", function()
 	it("should stringify as 'Enums'", function()

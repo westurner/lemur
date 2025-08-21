@@ -1,4 +1,4 @@
-local createEnum = import("../createEnum")
+local createEnum = require("../createEnum")
 
 return createEnum("ThumbnailSize", {
 	Size48x48 = 0,

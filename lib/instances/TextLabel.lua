@@ -1,10 +1,10 @@
-local Color3 = import("../types/Color3")
-local Font = import("../Enum/Font")
-local GuiObject = import("./GuiObject")
-local InstanceProperty = import("../InstanceProperty")
-local TextTruncate = import("../Enum/TextTruncate")
-local TextXAlignment = import("../Enum/TextXAlignment")
-local TextYAlignment = import("../Enum/TextYAlignment")
+local Color3 = require("../types/Color3")
+local Font = require("../Enum/Font")
+local GuiObject = require("./GuiObject")
+local InstanceProperty = require("../InstanceProperty")
+local TextTruncate = require("../Enum/TextTruncate")
+local TextXAlignment = require("../Enum/TextXAlignment")
+local TextYAlignment = require("../Enum/TextYAlignment")
 
 local TextLabel = GuiObject:extend("TextLabel", {
 	creatable = true,

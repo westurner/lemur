@@ -1,4 +1,4 @@
-local Instance = import("./Instance")
+local Instance = require("./Instance")
 
 describe("Instance", function()
 	it("should create instances of objects", function()

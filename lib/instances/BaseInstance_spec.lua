@@ -1,8 +1,8 @@
-local Game = import("./Game")
-local Folder = import("./Folder")
-local typeof = import("../functions/typeof")
+local Game = require("./Game")
+local Folder = require("./Folder")
+local typeof = require("../functions/typeof")
 
-local BaseInstance = import("./BaseInstance")
+local BaseInstance = require("./BaseInstance")
 
 describe("instances.BaseInstance", function()
 	it("should error when parenting instances to invalid objects", function()

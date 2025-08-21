@@ -1,4 +1,4 @@
-local StarterPlayerScripts = import("./StarterPlayerScripts")
+local StarterPlayerScripts = require("./StarterPlayerScripts")
 local StarterCharacterScripts = StarterPlayerScripts:extend("StarterCharacterScripts")
 
 return StarterCharacterScripts

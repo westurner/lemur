@@ -1,6 +1,6 @@
-local Signal = import("../Signal")
-local BaseInstance = import("./BaseInstance")
-local InstanceProperty = import("../InstanceProperty")
+local Signal = require("../Signal")
+local BaseInstance = require("./BaseInstance")
+local InstanceProperty = require("../InstanceProperty")
 
 local RunService = BaseInstance:extend("RunService")
 

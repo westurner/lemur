@@ -1,5 +1,5 @@
-local Workspace = import("./Workspace")
-local typeof = import("../functions/typeof")
+local Workspace = require("./Workspace")
+local typeof = require("../functions/typeof")
 
 describe("instances.Workspace", function()
 	it("should instantiate", function()

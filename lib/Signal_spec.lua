@@ -1,4 +1,4 @@
-local Signal = import("./Signal")
+local Signal = require("./Signal")
 
 describe("Signal", function()
 	it("should be instantiable", function()

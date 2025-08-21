@@ -1,6 +1,6 @@
-local BaseInstance = import("./BaseInstance")
-local InstanceProperty = import("../InstanceProperty")
-local Player = import("./Player")
+local BaseInstance = require("./BaseInstance")
+local InstanceProperty = require("../InstanceProperty")
+local Player = require("./Player")
 
 local Players = BaseInstance:extend("Players")
 

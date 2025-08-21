@@ -1,5 +1,5 @@
-local BaseInstance = import("./BaseInstance")
-local validateType = import("../validateType")
+local BaseInstance = require("./BaseInstance")
+local validateType = require("../validateType")
 local ContextActionService = BaseInstance:extend("ContextActionService")
 
 --[[

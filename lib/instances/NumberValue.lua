@@ -1,5 +1,5 @@
-local BaseInstance = import("./BaseInstance")
-local InstanceProperty = import("../InstanceProperty")
+local BaseInstance = require("./BaseInstance")
+local InstanceProperty = require("../InstanceProperty")
 
 local NumberValue = BaseInstance:extend("NumberValue", {
 	creatable = true,

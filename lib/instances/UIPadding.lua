@@ -1,6 +1,6 @@
-local BaseInstance = import("./BaseInstance")
-local InstanceProperty = import("../InstanceProperty")
-local UDim = import("../types/UDim")
+local BaseInstance = require("./BaseInstance")
+local InstanceProperty = require("../InstanceProperty")
+local UDim = require("../types/UDim")
 
 local UIPadding = BaseInstance:extend("UIPadding", {
 	creatable = true,

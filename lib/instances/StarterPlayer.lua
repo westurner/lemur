@@ -1,6 +1,6 @@
-local BaseInstance = import("./BaseInstance")
-local StarterCharacterScripts = import("./StarterCharacterScripts")
-local StarterPlayerScripts = import("./StarterPlayerScripts")
+local BaseInstance = require("./BaseInstance")
+local StarterCharacterScripts = require("./StarterCharacterScripts")
+local StarterPlayerScripts = require("./StarterPlayerScripts")
 
 local StarterPlayer = BaseInstance:extend("StarterPlayer")
 

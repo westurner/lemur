@@ -1,4 +1,4 @@
-local LocalizationService = import("./LocalizationService")
+local LocalizationService = require("./LocalizationService")
 
 describe("instances.LocalizationService", function()
 	it("should instantiate", function()

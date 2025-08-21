@@ -1,4 +1,4 @@
-local CoreGui = import("./CoreGui")
+local CoreGui = require("./CoreGui")
 
 describe("instances.CoreGui", function()
 	it("should instantiate", function()

@@ -1,4 +1,4 @@
-local createEnum = import("../createEnum")
+local createEnum = require("../createEnum")
 
 return createEnum("TextXAlignment", {
 	Left = 0,

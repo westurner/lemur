@@ -1,5 +1,5 @@
-local Game = import("./Game")
-local typeof = import("../functions/typeof")
+local Game = require("./Game")
+local typeof = require("../functions/typeof")
 
 describe("instances.Game", function()
 	it("should instantiate", function()

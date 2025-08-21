@@ -1,4 +1,4 @@
-local ServerStorage = import("./ServerStorage")
+local ServerStorage = require("./ServerStorage")
 
 describe("instances.ServerStorage", function()
 	it("should instantiate", function()

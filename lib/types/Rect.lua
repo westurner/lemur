@@ -1,7 +1,7 @@
-local assign = import("../assign")
-local typeKey = import("../typeKey")
-local typeof = import("../functions/typeof")
-local Vector2 = import("./Vector2")
+local assign = require("../assign")
+local typeKey = require("../typeKey")
+local typeof = require("../functions/typeof")
+local Vector2 = require("./Vector2")
 
 local Rect = {}
 

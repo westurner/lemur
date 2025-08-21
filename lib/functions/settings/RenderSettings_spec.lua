@@ -1,5 +1,5 @@
-local RenderSettings = import("./RenderSettings")
-local typeof = import("../typeof")
+local RenderSettings = require("./RenderSettings")
+local typeof = require("../typeof")
 
 describe("functions.settings.RenderSettings", function()
 	it("should be an object", function()

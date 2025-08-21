@@ -1,5 +1,5 @@
-local RunService = import("./RunService")
-local Signal = import("../Signal")
+local RunService = require("./RunService")
+local Signal = require("../Signal")
 
 describe("instances.RunService", function()
 	it("should instantiate", function()

@@ -1,4 +1,4 @@
-local bit32 = import("./bit32")
+local bit32 = require("./bit32")
 
 describe("libs.bit32", function()
 	describe("bor", function()

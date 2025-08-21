@@ -1,9 +1,9 @@
-local ScreenGui = import("./ScreenGui")
-local UDim2 = import("../types/UDim2")
-local typeof = import("../functions/typeof")
-local SizeConstraint = import("../Enum/SizeConstraint")
+local ScreenGui = require("./ScreenGui")
+local UDim2 = require("../types/UDim2")
+local typeof = require("../functions/typeof")
+local SizeConstraint = require("../Enum/SizeConstraint")
 
-local GuiObject = import("./GuiObject")
+local GuiObject = require("./GuiObject")
 
 local function extractVector2(v)
 	return { v.X, v.Y }

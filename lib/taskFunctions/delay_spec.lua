@@ -1,5 +1,5 @@
-local createDelay = import("./delay")
-local TaskScheduler = import("../TaskScheduler")
+local createDelay = require("./delay")
+local TaskScheduler = require("../TaskScheduler")
 
 describe("taskFunctions.delay", function()
 	it("should schedule after a small amount of time", function()

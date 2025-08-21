@@ -1,4 +1,4 @@
-local AnalyticsService = import("./AnalyticsService")
+local AnalyticsService = require("./AnalyticsService")
 
 describe("instances.AnalyticsService", function()
 	it("should instantiate", function()

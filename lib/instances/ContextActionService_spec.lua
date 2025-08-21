@@ -1,4 +1,4 @@
-local ContextActionService = import("./ContextActionService")
+local ContextActionService = require("./ContextActionService")
 
 describe("instances.ContextActionService", function()
 	it("should instantiate", function()

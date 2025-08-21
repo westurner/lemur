@@ -1,6 +1,6 @@
-local GuiObject = import("./GuiObject")
-local InstanceProperty = import("../InstanceProperty")
-local Signal = import("../Signal")
+local GuiObject = require("./GuiObject")
+local InstanceProperty = require("../InstanceProperty")
+local Signal = require("../Signal")
 local GuiButton = GuiObject:extend("GuiButton")
 
 GuiButton.properties.Activated = InstanceProperty.readOnly({

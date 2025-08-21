@@ -1,4 +1,4 @@
-local Vector3 = import("./Vector3")
+local Vector3 = require("./Vector3")
 
 local function extractValues(v)
 	return { v.X, v.Y, v.Z }

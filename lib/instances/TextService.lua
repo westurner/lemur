@@ -1,7 +1,7 @@
-local BaseInstance = import("./BaseInstance")
-local Font = import("../Enum/Font")
-local typeof = import("../functions/typeof")
-local Vector2 = import("../types/Vector2")
+local BaseInstance = require("./BaseInstance")
+local Font = require("../Enum/Font")
+local typeof = require("../functions/typeof")
+local Vector2 = require("../types/Vector2")
 
 local TextService = BaseInstance:extend("TextService")
 

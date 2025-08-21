@@ -1,9 +1,9 @@
-local Color3 = import("../types/Color3")
-local GuiObject = import("./GuiObject")
-local InstanceProperty = import("../InstanceProperty")
-local Rect = import("../types/Rect")
-local ScaleType = import("../Enum/ScaleType")
-local Vector2 = import("../types/Vector2")
+local Color3 = require("../types/Color3")
+local GuiObject = require("./GuiObject")
+local InstanceProperty = require("../InstanceProperty")
+local Rect = require("../types/Rect")
+local ScaleType = require("../Enum/ScaleType")
+local Vector2 = require("../types/Vector2")
 
 local ImageLabel = GuiObject:extend("ImageLabel", {
 	creatable = true,

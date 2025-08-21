@@ -1,5 +1,5 @@
-local BaseInstance = import("./BaseInstance")
-local InstanceProperty = import("../InstanceProperty")
+local BaseInstance = require("./BaseInstance")
+local InstanceProperty = require("../InstanceProperty")
 local LocalizationService = BaseInstance:extend("LocalizationService")
 
 LocalizationService.properties.SystemLocaleId = InstanceProperty.readOnly({

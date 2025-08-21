@@ -1,4 +1,4 @@
-local Stats = import("./Stats")
+local Stats = require("./Stats")
 
 describe("instances.Stats", function()
 	it("should instantiate", function()

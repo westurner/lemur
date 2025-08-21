@@ -1,4 +1,4 @@
-local UDim = import("./UDim")
+local UDim = require("./UDim")
 
 local function extractValues(udim)
 	return { udim.Scale, udim.Offset }

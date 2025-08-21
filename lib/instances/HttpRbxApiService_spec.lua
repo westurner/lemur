@@ -1,4 +1,4 @@
-local HttpRbxApiService = import("./HttpRbxApiService")
+local HttpRbxApiService = require("./HttpRbxApiService")
 
 describe("instances.HttpRbxApiService", function()
 	it("should instantiate", function()

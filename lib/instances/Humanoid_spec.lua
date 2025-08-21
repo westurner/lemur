@@ -1,6 +1,6 @@
-local Humanoid = import("./Humanoid")
-local Instance = import("../Instance")
-local Workspace = import("./Workspace")
+local Humanoid = require("./Humanoid")
+local Instance = require("../Instance")
+local Workspace = require("./Workspace")
 
 describe("instances.Humanoid", function()
 	it("should instantiate", function()

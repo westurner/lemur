@@ -1,4 +1,4 @@
-local InsertService = import("./InsertService")
+local InsertService = require("./InsertService")
 
 describe("instances.InsertService", function()
 	it("should instantiate", function()

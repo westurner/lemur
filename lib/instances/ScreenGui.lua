@@ -1,7 +1,7 @@
-local BaseInstance = import("./BaseInstance")
-local InstanceProperty = import("../InstanceProperty")
-local Vector2 = import("../types/Vector2")
-local ZIndexBehavior = import("../Enum/ZIndexBehavior")
+local BaseInstance = require("./BaseInstance")
+local InstanceProperty = require("../InstanceProperty")
+local Vector2 = require("../types/Vector2")
+local ZIndexBehavior = require("../Enum/ZIndexBehavior")
 
 local ScreenGui = BaseInstance:extend("ScreenGui", {
 	creatable = true,

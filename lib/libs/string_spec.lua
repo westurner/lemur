@@ -1,4 +1,4 @@
-local string = import("./string")
+local string = require("./string")
 
 describe("libs.string", function()
 	describe("split", function()

@@ -1,4 +1,4 @@
-local ReplicatedFirst = import("./ReplicatedFirst")
+local ReplicatedFirst = require("./ReplicatedFirst")
 
 describe("instances.ReplicatedFirst", function()
 	it("should instantiate", function()

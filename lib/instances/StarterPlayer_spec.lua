@@ -1,4 +1,4 @@
-local StarterPlayer = import("./StarterPlayer")
+local StarterPlayer = require("./StarterPlayer")
 
 describe("instances.StarterPlayer", function()
 	it("should instantiate", function()

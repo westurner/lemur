@@ -7,7 +7,7 @@ local names = {
 local taskFunctions = {}
 
 for _, name in ipairs(names) do
-	taskFunctions[name] = import("./" .. name)
+	taskFunctions[name] = require("./" .. name)
 end
 
 return taskFunctions

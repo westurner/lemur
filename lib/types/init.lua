@@ -10,7 +10,7 @@ local names = {
 local types = {}
 
 for _, name in ipairs(names) do
-	types[name] = import("./" .. name)
+	types[name] = require("./" .. name)
 end
 
 return types

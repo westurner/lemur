@@ -7,7 +7,7 @@ local names = {
 local functions = {}
 
 for _, name in ipairs(names) do
-	functions[name] = import("./" .. name)
+	functions[name] = require("./" .. name)
 end
 
 return functions

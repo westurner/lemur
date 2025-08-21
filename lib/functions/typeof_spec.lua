@@ -1,4 +1,4 @@
-local typeof = import("./typeof")
+local typeof = require("./typeof")
 
 describe("functions.typeof", function()
 	it("should identify all Lua primitives", function()
@@ -12,7 +12,7 @@ describe("functions.typeof", function()
 	end)
 
 	it("should identify all Instances as Instance", function()
-		local instances = import("../instances")
+		local instances = require("../instances")
 
 		for _, instance in pairs(instances) do
 			assert.equal("Instance", typeof(instance:new()))

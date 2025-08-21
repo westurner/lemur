@@ -1,6 +1,6 @@
-local Color3 = import("./Color3")
+local Color3 = require("./Color3")
 
-local typeof = import("../functions/typeof")
+local typeof = require("../functions/typeof")
 
 local function extractColors(color)
 	return {

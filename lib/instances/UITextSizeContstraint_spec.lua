@@ -1,5 +1,5 @@
-local Instance = import("../Instance")
-local typeof = import("../functions/typeof")
+local Instance = require("../Instance")
+local typeof = require("../functions/typeof")
 
 describe("instances.UITextSizeConstraint", function()
 	it("should instantiate", function()

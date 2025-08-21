@@ -1,4 +1,4 @@
-local MarketplaceService = import("./MarketplaceService")
+local MarketplaceService = require("./MarketplaceService")
 
 describe("instances.MarketplaceService", function()
 	it("should instantiate", function()

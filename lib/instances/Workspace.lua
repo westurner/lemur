@@ -1,6 +1,6 @@
-local BaseInstance = import("./BaseInstance")
-local Camera = import("./Camera")
-local InstanceProperty = import("../InstanceProperty")
+local BaseInstance = require("./BaseInstance")
+local Camera = require("./Camera")
+local InstanceProperty = require("../InstanceProperty")
 
 local Workspace = BaseInstance:extend("Workspace")
 

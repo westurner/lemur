@@ -1,4 +1,4 @@
-local math = import("./math")
+local math = require("./math")
 
 describe("libs.math", function()
 	describe("clamp", function()

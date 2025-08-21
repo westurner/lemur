@@ -1,4 +1,4 @@
-local ServerScriptService = import("./ServerScriptService")
+local ServerScriptService = require("./ServerScriptService")
 
 describe("instances.ServerScriptService", function()
 	it("should instantiate", function()

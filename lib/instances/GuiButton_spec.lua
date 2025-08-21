@@ -1,6 +1,6 @@
-local typeof = import("../functions/typeof")
+local typeof = require("../functions/typeof")
 
-local GuiButton = import("./GuiButton")
+local GuiButton = require("./GuiButton")
 
 describe("instances.GuiButton", function()
 	it("should instantiate", function()

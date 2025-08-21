@@ -1,8 +1,8 @@
-local Font = import("../Enum/Font")
-local Instance = import("../Instance")
-local TextXAlignment = import("../Enum/TextXAlignment")
-local TextYAlignment = import("../Enum/TextYAlignment")
-local typeof = import("../functions/typeof")
+local Font = require("../Enum/Font")
+local Instance = require("../Instance")
+local TextXAlignment = require("../Enum/TextXAlignment")
+local TextYAlignment = require("../Enum/TextYAlignment")
+local typeof = require("../functions/typeof")
 
 describe("instances.TextButton", function()
 	it("should instantiate", function()

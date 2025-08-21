@@ -1,4 +1,4 @@
-local UserInputService = import("./UserInputService")
+local UserInputService = require("./UserInputService")
 
 describe("instances.UserInputService", function()
 	it("should instantiate", function()

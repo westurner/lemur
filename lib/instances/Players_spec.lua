@@ -1,7 +1,7 @@
-local typeof = import("../functions/typeof")
+local typeof = require("../functions/typeof")
 
-local Model = import("./Model")
-local Players = import("./Players")
+local Model = require("./Model")
+local Players = require("./Players")
 
 describe("instances.Players", function()
 	it("should instantiate", function()

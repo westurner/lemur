@@ -1,4 +1,4 @@
-local CorePackages = import("./CorePackages")
+local CorePackages = require("./CorePackages")
 
 describe("instances.CorePackages", function()
 	it("should instantiate", function()

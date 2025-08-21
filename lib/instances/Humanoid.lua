@@ -1,7 +1,7 @@
-local BaseInstance = import("./BaseInstance")
-local InstanceProperty = import("../InstanceProperty")
-local Signal = import("../Signal")
-local validateType = import("../validateType")
+local BaseInstance = require("./BaseInstance")
+local InstanceProperty = require("../InstanceProperty")
+local Signal = require("../Signal")
+local validateType = require("../validateType")
 
 local Humanoid = BaseInstance:extend("Humanoid", {
 	creatable = true,

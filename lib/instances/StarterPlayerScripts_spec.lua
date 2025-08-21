@@ -1,4 +1,4 @@
-local StarterPlayerScripts = import("./StarterPlayerScripts")
+local StarterPlayerScripts = require("./StarterPlayerScripts")
 
 describe("instances.StarterPlayerScripts", function()
 	it("should instantiate", function()

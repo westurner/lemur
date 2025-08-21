@@ -1,4 +1,4 @@
-local StarterCharacterScripts = import("./StarterCharacterScripts")
+local StarterCharacterScripts = require("./StarterCharacterScripts")
 
 describe("instances.StarterCharacterScripts", function()
 	it("should instantiate", function()

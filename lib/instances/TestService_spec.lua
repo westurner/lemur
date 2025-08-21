@@ -1,4 +1,4 @@
-local TestService = import("./TestService")
+local TestService = require("./TestService")
 
 describe("instances.TestService", function()
 	it("should instantiate", function()

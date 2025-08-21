@@ -1,9 +1,9 @@
-local Instance = import("../Instance")
-local ScrollingDirection = import("../Enum/ScrollingDirection")
-local ScrollBarInset = import("../Enum/ScrollBarInset")
-local typeof = import("../functions/typeof")
-local UDim2 = import("../types/UDim2")
-local VerticalScrollBarPosition = import("../Enum/VerticalScrollBarPosition")
+local Instance = require("../Instance")
+local ScrollingDirection = require("../Enum/ScrollingDirection")
+local ScrollBarInset = require("../Enum/ScrollBarInset")
+local typeof = require("../functions/typeof")
+local UDim2 = require("../types/UDim2")
+local VerticalScrollBarPosition = require("../Enum/VerticalScrollBarPosition")
 
 local function extractVector2(vector2)
 	return { vector2.X, vector2.Y }

@@ -1,4 +1,4 @@
-local VirtualInputManager = import("./VirtualInputManager")
+local VirtualInputManager = require("./VirtualInputManager")
 
 describe("instances.VirtualInputManager", function()
 	it("should instantiate", function()

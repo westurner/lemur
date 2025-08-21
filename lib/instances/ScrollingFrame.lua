@@ -1,10 +1,10 @@
-local ScrollingDirection = import("../Enum/ScrollingDirection")
-local ScrollBarInset = import("../Enum/ScrollBarInset")
-local VerticalScrollBarPosition = import("../Enum/VerticalScrollBarPosition")
-local GuiObject = import("./GuiObject")
-local InstanceProperty = import("../InstanceProperty")
-local UDim2 = import("../types/UDim2")
-local Vector2 = import("../types/Vector2")
+local ScrollingDirection = require("../Enum/ScrollingDirection")
+local ScrollBarInset = require("../Enum/ScrollBarInset")
+local VerticalScrollBarPosition = require("../Enum/VerticalScrollBarPosition")
+local GuiObject = require("./GuiObject")
+local InstanceProperty = require("../InstanceProperty")
+local UDim2 = require("../types/UDim2")
+local Vector2 = require("../types/Vector2")
 
 local ScrollingFrame = GuiObject:extend("ScrollingFrame", {
 	creatable = true,

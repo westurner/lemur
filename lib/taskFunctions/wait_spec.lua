@@ -1,5 +1,5 @@
-local createWait = import("./wait")
-local TaskScheduler = import("../TaskScheduler")
+local createWait = require("./wait")
+local TaskScheduler = require("../TaskScheduler")
 
 describe("taskFunctions.wait", function()
 	it("should reschedule self after the specified time", function()

@@ -1,10 +1,10 @@
-local BaseInstance = import("./BaseInstance")
-local Color3 = import("../types/Color3")
-local InstanceProperty = import("../InstanceProperty")
-local Signal = import("../Signal")
-local SizeConstraint = import("../Enum/SizeConstraint")
-local UDim2 = import("../types/UDim2")
-local Vector2 = import("../types/Vector2")
+local BaseInstance = require("./BaseInstance")
+local Color3 = require("../types/Color3")
+local InstanceProperty = require("../InstanceProperty")
+local Signal = require("../Signal")
+local SizeConstraint = require("../Enum/SizeConstraint")
+local UDim2 = require("../types/UDim2")
+local Vector2 = require("../types/Vector2")
 
 local GuiObject = BaseInstance:extend("GuiObject")
 

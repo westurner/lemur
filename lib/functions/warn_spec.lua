@@ -1,4 +1,4 @@
-local warn = import("./warn")
+local warn = require("./warn")
 
 local function setupWarnDetour()
 	local oldErr = io.stderr

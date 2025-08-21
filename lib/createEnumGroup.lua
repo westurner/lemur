@@ -1,5 +1,5 @@
-local typeKey = import("./typeKey")
-local typeof = import("./functions/typeof")
+local typeKey = require("./typeKey")
+local typeof = require("./functions/typeof")
 
 local function createEnumGroup(enums)
 	for enumName, enum in pairs(enums) do

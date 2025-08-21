@@ -1,4 +1,4 @@
-local BaseInstance = import("./BaseInstance")
+local BaseInstance = require("./BaseInstance")
 local InsertService = BaseInstance:extend("InsertService")
 
 return InsertService

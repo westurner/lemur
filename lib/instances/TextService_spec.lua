@@ -1,8 +1,8 @@
-local Font = import("../Enum/Font")
-local Vector2 = import("../types/Vector2")
-local typeof = import("../functions/typeof")
+local Font = require("../Enum/Font")
+local Vector2 = require("../types/Vector2")
+local typeof = require("../functions/typeof")
 
-local TextService = import("./TextService")
+local TextService = require("./TextService")
 
 describe("instances.TextService", function()
 	it("should instantiate", function()

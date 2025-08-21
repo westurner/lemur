@@ -1,6 +1,6 @@
-local BaseInstance = import("./BaseInstance")
-local typeof = import("../functions/typeof")
-local json = import("../json")
+local BaseInstance = require("./BaseInstance")
+local typeof = require("../functions/typeof")
+local json = require("../json")
 
 local HttpService = BaseInstance:extend("HttpService")
 

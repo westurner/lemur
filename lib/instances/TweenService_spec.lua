@@ -1,4 +1,4 @@
-local TweenService = import("./TweenService")
+local TweenService = require("./TweenService")
 
 describe("instances.TweenService", function()
 	it("should instantiate", function()

@@ -1,6 +1,6 @@
-local UIGridStyleLayout = import("./UIGridStyleLayout")
-local InstanceProperty = import("../InstanceProperty")
-local UDim = import("../types/UDim")
+local UIGridStyleLayout = require("./UIGridStyleLayout")
+local InstanceProperty = require("../InstanceProperty")
+local UDim = require("../types/UDim")
 
 local UIListLayout = UIGridStyleLayout:extend("UIListLayout", {
 	creatable = true,

@@ -1,5 +1,5 @@
 describe("fs", function()
-	local fs = import("./fs")
+	local fs = require("./fs")
 
 	it("should return errors when failing to open a file", function()
 		local contents, err = fs.read("nuclear launch codes.txt")

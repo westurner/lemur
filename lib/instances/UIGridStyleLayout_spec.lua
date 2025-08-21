@@ -1,10 +1,10 @@
-local FillDirection = import("../Enum/FillDirection")
-local HorizontalAlignment = import("../Enum/HorizontalAlignment")
-local SortOrder = import("../Enum/SortOrder")
-local typeof = import("../functions/typeof")
-local VerticalAlignment = import("../Enum/VerticalAlignment")
+local FillDirection = require("../Enum/FillDirection")
+local HorizontalAlignment = require("../Enum/HorizontalAlignment")
+local SortOrder = require("../Enum/SortOrder")
+local typeof = require("../functions/typeof")
+local VerticalAlignment = require("../Enum/VerticalAlignment")
 
-local UIGridStyleLayout = import("./UIGridStyleLayout")
+local UIGridStyleLayout = require("./UIGridStyleLayout")
 
 describe("instances.UIGridStyleLayout", function()
 	it("should instantiate", function()

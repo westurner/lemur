@@ -1,4 +1,4 @@
-local ReplicatedStorage = import("./ReplicatedStorage")
+local ReplicatedStorage = require("./ReplicatedStorage")
 
 describe("instances.ReplicatedStorage", function()
 	it("should instantiate", function()

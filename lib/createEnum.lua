@@ -1,4 +1,4 @@
-local typeKey = import("./typeKey")
+local typeKey = require("./typeKey")
 
 local function createEnumVariant(enum, variantName, variantValue)
 	local enumVariant = newproxy(true)
